@@ -1,0 +1,39 @@
+/* The Last Light of Gullrock — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0a0f1a; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f4ead2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { width: min(1280px, 100vw); padding: 12px; }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #d8b25a;
+  border-radius: 8px;
+  background: #101623;
+  cursor: pointer;
+}
+.help {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #8a93a6;
+}
+#selftest {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #9be28a;
+  font: 13px/1.5 monospace;
+  white-space: pre;
+  z-index: 10;
+}
